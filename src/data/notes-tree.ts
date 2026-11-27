@@ -12,7 +12,11 @@ export const notesTree: NoteNode[] = [
       {
         title: "Commutators",
         href: "/quantum/commutators",
+
       },
+        {
+           title: "Vector Spaces",
+           href: "/quantum/vectorspaces"},
     ],
   },
   {
